@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: devops-config
+  namespace: devops
+data:
+  DB_URL: "jdbc:postgresql://REPLACE_WITH_PRIVATE_RDS_ENDPOINT:5432/devopsdb"

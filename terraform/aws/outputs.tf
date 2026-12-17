@@ -1,0 +1,11 @@
+output "ecr_repository_url" { value = module.ecr.repository_url }
+output "ecr_repository_name" { value = module.ecr.repository_name }
+output "jenkins_instance_id" { value = module.jenkins.instance_id }
+output "jenkins_public_ip" { value = module.jenkins.public_ip }
+output "jenkins_role_arn" { value = module.jenkins.instance_role_arn }
+output "eks_cluster_name" { value = module.eks.cluster_name }
+output "eks_cluster_endpoint" { value = module.eks.cluster_endpoint }
+output "rds_endpoint" { value = module.rds.address }
+output "rds_port" { value = module.rds.port }
+output "vpc_id" { value = module.networking.vpc_id }
+output "private_subnet_cidrs" { value = module.networking.private_subnet_cidrs }
